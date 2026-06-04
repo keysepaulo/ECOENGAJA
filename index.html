@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoEngaja</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>EcoEngaja 4.0</h1>
+    <p>Engajamento e Sustentabilidade na Indústria</p>
+</header>
+
+<section class="sobre">
+    <h2>Sobre o Projeto</h2>
+    <p>
+        O EcoEngaja é uma plataforma desenvolvida para incentivar práticas sustentáveis
+        dentro das indústrias, promovendo conscientização ambiental e participação dos colaboradores.
+    </p>
+</section>
+
+<section class="dashboard">
+    <h2>Indicadores Ambientais</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Energia</h3>
+            <p>75%</p>
+        </div>
+
+        <div class="card">
+            <h3>Água</h3>
+            <p>60%</p>
+        </div>
+
+        <div class="card">
+            <h3>Reciclagem</h3>
+            <p>82%</p>
+        </div>
+
+        <div class="card">
+            <h3>CO₂</h3>
+            <p>40%</p>
+        </div>
+    </div>
+</section>
+
+<section class="desafios">
+    <h2>Desafios Sustentáveis</h2>
+
+    <ul>
+        <li>Reduzir uso de papel</li>
+        <li>Desligar equipamentos sem uso</li>
+        <li>Separar resíduos recicláveis</li>
+    </ul>
+
+    <button onclick="participar()">Participar</button>
+</section>
+
+<section class="calculadora">
+    <h2>Calculadora de Pegada de Carbono</h2>
+
+    <input type="number" id="energia" placeholder="Digite o consumo de energia">
+    <button onclick="calcular()">Calcular</button>
+
+    <p id="resultado"></p>
+</section>
+
+<footer>
+    <p>Projeto Acadêmico - Indústria e Sustentabilidade</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
